@@ -1,0 +1,3 @@
+Capturas de la plataforma para la presentación.
+Nombres esperados (png, jpg o webp): dashboard, centro-tareas, radicacion, sticker, oficina-virtual, agentes.
+La página 'Lo nuevo en la plataforma' aparece sola cuando exista al menos una.
